@@ -353,6 +353,18 @@ span {
     }
 }
 
+@media (max-width: 600px) {
+    .guides h1{
+        font-size: 23px;
+    }
+
+    .guides p{
+        font-size: 19px;
+    }
+
+    
+}
+
 
 
 /* REGISTER */
@@ -922,5 +934,10 @@ li h1 {
     .news-letter h1 {
         font-size: 20px;
     }
+
+    li p{
+        font-size: 17px;
+    }
+   
 
 }
